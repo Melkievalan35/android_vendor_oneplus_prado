@@ -2971,11 +2971,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/scaler_params.pb:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/scaler_params.pb \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/wlc_model.tflite:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/wlc_model.tflite \
     vendor/oneplus/prado/proprietary/system_ext/etc/sensor/oplus_sys_sensor_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sensor/oplus_sys_sensor_config.xml \
-    vendor/oneplus/prado/proprietary/vendor/bin/checkpoint_gc:$(TARGET_COPY_OUT_VENDOR)/bin/checkpoint_gc \
     vendor/oneplus/prado/proprietary/vendor/etc/2024-08-20_platform_RSA_SM7635_license_6bba4e2e-1118-4182-a4f9-b5d14460d8f9.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/2024-08-20_platform_RSA_SM7635_license_6bba4e2e-1118-4182-a4f9-b5d14460d8f9.pfm \
     vendor/oneplus/prado/proprietary/vendor/etc/2024-11-05_platform_RSA_SM6650_license_aecd1db6-677b-4bf3-8948-7992b7cdfb3e.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/2024-11-05_platform_RSA_SM6650_license_aecd1db6-677b-4bf3-8948-7992b7cdfb3e.pfm \
-    vendor/oneplus/prado/proprietary/vendor/etc/IPACM_Filter_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/IPACM_Filter_cfg.xml \
-    vendor/oneplus/prado/proprietary/vendor/etc/IPACM_cfg.xml:$(TARGET_COPY_OUT_VENDOR)/etc/IPACM_cfg.xml \
     vendor/oneplus/prado/proprietary/vendor/etc/O_STX_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_STX_platform_license.pfm \
     vendor/oneplus/prado/proprietary/vendor/etc/O_TDD-Bypass_SM7675_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_TDD-Bypass_SM7675_platform_license.pfm \
     vendor/oneplus/prado/proprietary/vendor/etc/O_TDD-Bypass_platform_license.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/O_TDD-Bypass_platform_license.pfm \
@@ -3164,7 +3161,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init.qti.fm.sh:$(TARGET_COPY_OUT_VENDOR)/etc/init.qti.fm.sh \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.audio.service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service_64.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-qti.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.drm-service.clearkey.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm-service.clearkey.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.gatekeeper-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service-qti.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-aidl-service-qti.rc \
@@ -3172,10 +3168,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.power-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.power-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.security.keymint-service-qti.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.thermal-service.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.thermal-service.qti.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.wifi-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/cas-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cas-default.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
@@ -3185,14 +3177,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dlsc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dlsc.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dpmQmiMgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dpmQmiMgr.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/feature_enabler_client.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/feature_enabler_client.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/hostapd.android.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hostapd.android.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/ims-dataservice-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims-dataservice-daemon.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/imsdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/imsdaemon.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.embmssl_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.embmssl_server.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qccvendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qccvendor.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qlm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qlm-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.display_boot.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.display_boot.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.fm.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.media.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
@@ -3201,7 +3191,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/ipacm-diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm-diag.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/ipacm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/nicmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nicmd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
@@ -3223,16 +3212,12 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qsap.qapeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.qapeservice.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qsap.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.sensors.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.audio-adsprpc-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.cdsprpc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.cdsprpc-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.diag.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.display.allocator-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.allocator-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.display.demura-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.demura-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp@1.0-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.factory-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.factory-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.hardware.factory@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.factory@1.0-service.rc \
@@ -3250,7 +3235,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.memory.pasrmanager-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.memory.pasrmanager-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.pasrknob@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.pasrknob@1.0-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.psiclient@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.psiclient@1.0-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.qspa-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspa-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.qspmhal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.qspmhal-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.smp2p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.smp2p.rc \
@@ -3483,7 +3467,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     vendor/oneplus/prado/proprietary/vendor/etc/wifi/qca6750/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/qca6750/WCNSS_qcom_cfg.ini \
     vendor/oneplus/prado/proprietary/vendor/etc/wifi/vendor_cmd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_cmd.xml \
-    vendor/oneplus/prado/proprietary/vendor/etc/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     vendor/oneplus/prado/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/oneplus/prado/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
     vendor/oneplus/prado/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
@@ -3594,11 +3577,8 @@ PRODUCT_PACKAGES += \
     vendor.pixelworks.hardware.feature@1.1_system \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.gnss-V8-cpp \
-    vendor.qti.hardware.bluetooth.audio-V1-ndk_system \
     vendor.qti.hardware.data.connectionaidl-V1-ndk_system \
     vendor.qti.hardware.fm-V1-ndk \
-    android.hardware.graphics.allocator-V1-ndk_vendor \
-    android.hardware.sensors-V2-ndk_vendor \
     btaudio_offload_if \
     com.qti.eeprom.gt24p128c2csli_imx766 \
     com.qti.eeprom.gt24p64b_imx688 \
@@ -3775,30 +3755,11 @@ PRODUCT_PACKAGES += \
     libq3dtools_adreno \
     libq3dtools_esx \
     ftm_fm_lib \
-    android.hardware.audio.effect@2.0-impl_vendor \
-    android.hardware.audio.effect@4.0-impl_vendor \
-    android.hardware.audio.effect@5.0-impl_vendor \
-    android.hardware.audio.effect@6.0-impl_vendor \
-    android.hardware.audio.effect@7.0-impl_vendor \
-    android.hardware.audio@2.0-impl_vendor \
-    android.hardware.audio@4.0-impl_vendor \
-    android.hardware.audio@5.0-impl_vendor \
-    android.hardware.audio@6.0-impl_vendor \
-    android.hardware.audio@7.0-impl_vendor \
-    android.hardware.audio@7.1-impl_vendor \
     android.hardware.bluetooth.audio-impl-qti \
-    android.hardware.bluetooth.audio@2.0-impl_vendor \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@1.1-impl-qti \
     android.hardware.gnss-aidl-impl-qti \
-    android.hardware.renderscript@1.0-impl_vendor \
-    android.hardware.soundtrigger@2.2-impl_vendor \
-    android.hardware.soundtrigger@2.3-impl_vendor \
-    audio.bluetooth.default_vendor \
     audio.bluetooth_qti.default \
-    audio.primary.volcano_vendor \
-    audio.r_submix.default_vendor \
-    audio.usb.default_vendor \
     camera.qcom.milos \
     camera.qcom \
     com.dsi.ant@1.0-impl \
@@ -3806,8 +3767,6 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override \
     libEseUtils \
     libqtigatekeeper \
-    sensors.dynamic_sensor_hal_vendor \
-    sound_trigger.primary.volcano \
     vendor.qti.hardware.alarm-impl \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
     vendor.qti.hardware.bluetooth_audio@2.1-impl \
@@ -3865,9 +3824,6 @@ PRODUCT_PACKAGES += \
     libTxPwrJni \
     libVoiceSdk \
     libWlanServiceJni \
-    lib_bt_aptx_vendor \
-    lib_bt_ble_vendor \
-    lib_bt_bundle_vendor \
     libadaptlaunch \
     libadm \
     libadreno_app_profiles \
@@ -3875,43 +3831,28 @@ PRODUCT_PACKAGES += \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
-    libagm_vendor \
-    libagm_compress_plugin_vendor \
-    libagm_mixer_plugin_vendor \
-    libagm_pcm_plugin_vendor \
-    libagmclient_vendor \
     libagmmixer \
     libaidenoiser \
     libaidenoiserv2 \
     libaodoptfeature \
     libapengine \
     libappclassifier \
-    libar-acdb_vendor \
-    libar-gpr_vendor \
-    libar-gsl_vendor \
-    libar-pal_vendor \
     libarcsoft_triple_sat \
     libarcsoft_triple_zoomtranslator \
     libarmemlog \
-    libats_vendor \
     libaudio_log_utils \
-    libaudiochargerlistener_vendor \
     libaudiofeaturestats \
     libbacklight-calib \
     libbase64 \
     libbatching \
-    libbatterylistener_vendor \
     libbitmlengine \
     libbitmlenginev2 \
-    libbluetooth_audio_session_vendor \
-    libbluetooth_audio_session_aidl_vendor \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
     libbt-hidlclient \
     libbtnv \
     libcacertclient \
-    libcamera2ndk_vendor_vendor \
     libcamerapostproc \
     libcamxcommonutils \
     libcamxexternalformatutils \
@@ -3938,7 +3879,6 @@ PRODUCT_PACKAGES += \
     libcert_parse.wpa_s \
     libchifeature2 \
     libchilog \
-    libcld80211_vendor \
     libclstc_algorithm_adapter \
     libclstc_gcp_adapter \
     libclstc_tm \
@@ -3951,7 +3891,6 @@ PRODUCT_PACKAGES += \
     libcommonchiutils \
     libconfigdb \
     libcpion \
-    libcustomva_intf_vendor \
     libcv_common \
     libcwb_client_vendor \
     libcwb_qcom_aidl \
@@ -3961,8 +3900,6 @@ PRODUCT_PACKAGES += \
     libdiagjni \
     libdigital-dimming \
     libdisp-aba \
-    libdisplayconfig.qti_vendor \
-    libdisplaydebug_vendor \
     libdisplayqos \
     libdisplayskuutils \
     libdpmqmihal \
@@ -3970,7 +3907,6 @@ PRODUCT_PACKAGES += \
     libdpps \
     libdrmfs \
     libdrmtime \
-    libdrmutils_vendor \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
@@ -3987,8 +3923,6 @@ PRODUCT_PACKAGES += \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
-    libfilefinder_vendor \
-    libfmpal_vendor \
     libgame_enhance \
     libgamepoweroptfeature \
     libgdtap \
@@ -3997,11 +3931,7 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
-    libgpu_tonemapper_vendor \
     libgpudataproducer \
-    libgralloc.qti_vendor \
-    libgralloccore_vendor \
-    libgrallocutils_vendor \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
@@ -4013,17 +3943,12 @@ PRODUCT_PACKAGES += \
     libhdrdynamic \
     libhdrdynamicootf \
     libhdrvivid \
-    libhfp_pal_vendor \
-    libhidparser_vendor \
-    libhistogram_vendor \
     libhme \
-    libhotword_intf_vendor \
     libhwconfigurationutil \
     libhwcsensor \
     libiccprofile \
     libidl \
     libintervmipc \
-    libipanat_vendor \
     libipebpsstriping \
     libipebpsstriping170 \
     libipebpsstriping480 \
@@ -4034,15 +3959,11 @@ PRODUCT_PACKAGES += \
     libjni_imageutil \
     libjnihelper \
     libjpege \
-    libjson_vendor \
     libkcl \
     libkernelmanager \
-    libkeymaster_messages_vendor \
     libkeymasterdeviceutils \
     libkeymasterprovision \
     libkeymasterutils \
-    libkeystore-engine-wifi-hidl_vendor \
-    libkeystore-wifi-hidl_vendor \
     liblbs_core \
     liblearningmodule \
     liblightninglaunches \
@@ -4075,8 +3996,6 @@ PRODUCT_PACKAGES += \
     liblowi_common \
     liblowi_wifihal \
     liblqe \
-    liblx-ar_util_vendor \
-    liblx-osal_vendor \
     libmapdata_api \
     libmasc \
     libmcs \
@@ -4109,8 +4028,6 @@ PRODUCT_PACKAGES += \
     libmmrtpencoder_vendor \
     libnanopb \
     libnative-api \
-    libnetfilter_conntrack_vendor \
-    libnfnetlink_vendor \
     libnicm \
     libnicm_dsi \
     libnicm_interface \
@@ -4121,7 +4038,6 @@ PRODUCT_PACKAGES += \
     libnicm_utils \
     libnicm_vh \
     liboemaids_vendor \
-    liboffloadhal_vendor \
     liboffscreenpoweroptfeature \
     libolc_vnd \
     libopencv \
@@ -4131,8 +4047,6 @@ PRODUCT_PACKAGES += \
     libos \
     libosensenativeproxy_client \
     libpal_net_if \
-    libpalclient_vendor \
-    libpasn_vendor \
     libpasrutils \
     libpdmapper \
     libpdnotifier \
@@ -4191,14 +4105,12 @@ PRODUCT_PACKAGES += \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
-    libqdMetaData_vendor \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdcm-mode-parser \
     libqdi \
     libqdp \
     libqdpr \
-    libqdutils_vendor \
     libqesdk2_0 \
     libqesdk_manager \
     libqesdoem_query_sys \
@@ -4223,7 +4135,6 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqseed3 \
     libqsegnet \
-    libqservice_vendor \
     libqsh \
     libqsh_wifi_test \
     libqshcamera \
@@ -4237,7 +4148,6 @@ PRODUCT_PACKAGES += \
     libqti-qesdk-secure \
     libqti-util \
     libqti-utils \
-    libqti_vndfwk_detect_vendor_vendor \
     libqtigefar \
     libqtiidentitycredential \
     libqtikeymaster4 \
@@ -4255,27 +4165,20 @@ PRODUCT_PACKAGES += \
     libril-qc-ltedirectdisc \
     libril-qc-radioconfig \
     librilqmimiscservices \
-    librmnetctl_vendor \
     librpmb \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdedrm_vendor \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmcore_vendor \
-    libsdmdal_vendor \
     libsdmextension \
-    libsdmutils_vendor \
     libsdsprpc \
     libsensorcal \
-    libsensorndkbridge_vendor \
     libsensorslog \
     libsfeShiftExtrapolation \
-    libsgutils2_vendor \
     libshsc \
     libsi \
     libsilkyscrolls \
@@ -4284,7 +4187,6 @@ PRODUCT_PACKAGES += \
     libsmemlog \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
-    libsndcardparser_vendor \
     libsns_api \
     libsns_device_mode_stub \
     libsns_direct_channel_stub \
@@ -4337,12 +4239,8 @@ PRODUCT_PACKAGES += \
     libvideotxr \
     libvideoutils \
     libvmfilexfer \
-    libvmmem_vendor \
-    libvndfwk_detect_jni.qti_vendor_vendor \
     libvui_dmgr \
     libvui_dmgr_client \
-    libvui_intf_vendor \
-    libwfdaac_vendor_vendor \
     libwfdcodecv4l2_proprietary \
     libwfdcommonutils_proprietary \
     libwfdconfigutils_proprietary \
@@ -4363,12 +4261,8 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc_vendor \
     libwfduibcsrcinterface_vendor \
     libwfdutils_proprietary \
-    libwifi-hal-ctrl_vendor \
-    libwifi-hal-qcom_vendor \
-    libwifi-hal_vendor \
     libwifiobserver \
     libwms \
-    libwpa_client_vendor \
     libwqe \
     libxml \
     libxtadapter \
@@ -4406,12 +4300,8 @@ PRODUCT_PACKAGES += \
     libvrt_aide_dsp_skel \
     sensors.qsh \
     libasphere \
-    libqcompostprocbundle_vendor \
-    libqcomvisualizer_vendor \
-    libqcomvoiceprocessing_vendor \
     libquasar \
     libshoebox \
-    libvolumelistener_vendor \
     vendor.display.color@1.0 \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
@@ -4460,8 +4350,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.gnss-V6-ndk \
     vendor.qti.gnss-service \
-    vendor.qti.hardware.AGMIPC@1.0-impl_vendor \
-    vendor.qti.hardware.AGMIPC@1.0_vendor \
     vendor.qti.hardware.ListenSoundModel@1.0-impl \
     vendor.qti.hardware.ListenSoundModel@1.0 \
     vendor.qti.hardware.alarm-V1-ndk \
@@ -4493,21 +4381,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
-    vendor.qti.hardware.display.color-V1-ndk_vendor \
-    vendor.qti.hardware.display.composer3-V1-ndk_vendor \
-    vendor.qti.hardware.display.config-V1-ndk_vendor \
-    vendor.qti.hardware.display.config-V10-ndk_vendor \
-    vendor.qti.hardware.display.config-V11-ndk_vendor \
-    vendor.qti.hardware.display.config-V2-ndk_vendor \
-    vendor.qti.hardware.display.config-V3-ndk_vendor \
-    vendor.qti.hardware.display.config-V4-ndk_vendor \
-    vendor.qti.hardware.display.config-V5-ndk_vendor \
-    vendor.qti.hardware.display.config-V6-ndk_vendor \
-    vendor.qti.hardware.display.config-V7-ndk_vendor \
-    vendor.qti.hardware.display.config-V8-ndk_vendor \
-    vendor.qti.hardware.display.config-V9-ndk_vendor \
-    vendor.qti.hardware.display.demura-V1-ndk_vendor \
-    vendor.qti.hardware.display.postproc-V1-ndk_vendor \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.dpmservice@1.0 \
     vendor.qti.hardware.dpmservice@1.1 \
@@ -4527,8 +4400,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.limits@1.2 \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
-    vendor.qti.hardware.pal@1.0-impl_vendor \
-    vendor.qti.hardware.pal@1.0_vendor \
     vendor.qti.hardware.perf2-V1-ndk \
     vendor.qti.hardware.power.powermodule-V1-ndk \
     vendor.qti.hardware.qccsyshal@1.0 \
@@ -4662,7 +4533,6 @@ PRODUCT_PACKAGES += \
     lib-imsvtextutils \
     lib-imsvtutils \
     libdiag_system \
-    libdisplayconfig.system.qti_system_ext \
     libdolbyproxyandroid \
     libdolbyui \
     libdpmframework \
@@ -4690,13 +4560,6 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.1_system_ext \
     vendor.display.color@1.2_system_ext \
     vendor.display.color@1.3_system_ext \
-    vendor.display.config@1.0_system_ext \
-    vendor.display.config@1.1_system_ext \
-    vendor.display.config@1.2_system_ext \
-    vendor.display.config@1.3_system_ext \
-    vendor.display.config@1.4_system_ext \
-    vendor.display.config@1.5_system_ext \
-    vendor.display.config@2.0_system_ext \
     vendor.display.postproc@1.0_system_ext \
     vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_system_ext \
     vendor.oplus.hardware.charger-V1-ndk \
@@ -4725,9 +4588,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.slm@1.0_system_ext \
     vendor.qti.diaghal@1.0_system_ext \
     vendor.qti.hardware.alarm@1.0 \
-    vendor.qti.hardware.btconfigstore@1.0_system_ext \
-    vendor.qti.hardware.btconfigstore@2.0_system_ext \
-    vendor.qti.hardware.capabilityconfigstore@1.0_system_ext \
     vendor.qti.hardware.cvp@1.0 \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
     vendor.qti.hardware.data.cne.internal.constants@1.0 \
@@ -4747,26 +4607,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.ka-V1-ndk_system_ext \
     vendor.qti.hardware.data.lce@1.0_system_ext \
     vendor.qti.hardware.data.qmi@1.0 \
-    vendor.qti.hardware.display.composer@3.0_system_ext \
-    vendor.qti.hardware.display.composer@3.1_system_ext \
-    vendor.qti.hardware.display.config-V1-ndk_system_ext \
-    vendor.qti.hardware.display.config-V10-ndk_system_ext \
-    vendor.qti.hardware.display.config-V11-ndk_system_ext \
-    vendor.qti.hardware.display.config-V12-ndk_system_ext \
-    vendor.qti.hardware.display.config-V13-ndk_system_ext \
-    vendor.qti.hardware.display.config-V14-ndk_system_ext \
-    vendor.qti.hardware.display.config-V15-ndk_system_ext \
-    vendor.qti.hardware.display.config-V16-ndk_system_ext \
-    vendor.qti.hardware.display.config-V17-ndk_system_ext \
-    vendor.qti.hardware.display.config-V18-ndk_system_ext \
-    vendor.qti.hardware.display.config-V2-ndk_system_ext \
-    vendor.qti.hardware.display.config-V3-ndk_system_ext \
-    vendor.qti.hardware.display.config-V4-ndk_system_ext \
-    vendor.qti.hardware.display.config-V5-ndk_system_ext \
-    vendor.qti.hardware.display.config-V6-ndk_system_ext \
-    vendor.qti.hardware.display.config-V7-ndk_system_ext \
-    vendor.qti.hardware.display.config-V8-ndk_system_ext \
-    vendor.qti.hardware.display.config-V9-ndk_system_ext \
     vendor.qti.hardware.dpmaidlservice-V1-ndk_system_ext \
     vendor.qti.hardware.dpmservice@1.0_system_ext \
     vendor.qti.hardware.dpmservice@1.1_system_ext \
@@ -4779,10 +4619,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.limits@1.0_system_ext \
     vendor.qti.hardware.limits@1.1_system_ext \
     vendor.qti.hardware.mwqemadapter@1.0_system_ext \
-    vendor.qti.hardware.perf@2.0_system_ext \
-    vendor.qti.hardware.perf@2.1_system_ext \
-    vendor.qti.hardware.perf@2.2_system_ext \
-    vendor.qti.hardware.perf@2.3_system_ext \
     vendor.qti.hardware.qccsyshal@1.0_system_ext \
     vendor.qti.hardware.qccsyshal@1.1_system_ext \
     vendor.qti.hardware.qccsyshal@1.2-halimpl \
@@ -5215,11 +5051,9 @@ PRODUCT_PACKAGES += \
     ImsRtpService-aidl.xml \
     android.hardware.drm-service.xml \
     android.hardware.gnss-aidl-service-qti.xml \
-    android.hardware.graphics.mapper-impl-qti-display.xml \
     android.hardware.radio.config.xml \
     android.hardware.secure_element.xml \
     android.hardware.security.keymint-service-qti.xml \
-    android.hardware.thermal-service.qti.xml \
     atfwd-saidl.xml \
     bluetooth_audio.xml \
     bttpi-saidl.xml \
@@ -5242,8 +5076,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.diag.hal.service.xml \
     vendor.qti.gnss-service.xml \
     vendor.qti.hardware.alarm.xml \
-    vendor.qti.hardware.display.allocator-service.xml \
-    vendor.qti.hardware.display.demura-service.xml \
     vendor.qti.hardware.embmssl.xml \
     vendor.qti.hardware.factory.ifactory.xml \
     vendor.qti.hardware.lights.service.xml \
@@ -5260,7 +5092,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.factoryaidlservice.xml \
     vendor.qti.memory.pasrmanager-service.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
-    vendor.qti.qspa-service.xml \
     vendor.qti.qspmhal-service.xml \
     manifest_volcano.xml \
     vendor.qti.hardware.sigma_miracast.xml \
@@ -5324,7 +5155,6 @@ PRODUCT_PACKAGES += \
     agmvoiceui \
     ar_util_in_test_example \
     athdiag \
-    audioadsprpcd_vendor \
     audiodsd2pcmtest \
     audioflacapp \
     cdsprpcd \
@@ -5332,9 +5162,6 @@ PRODUCT_PACKAGES += \
     cnss-daemon \
     cnss_cli \
     cnss_diag \
-    color_sampling_test_vendor \
-    color_sampling_tool_vendor \
-    cplay_vendor \
     ctrlapp_dut \
     debug-diag \
     diag-router \
@@ -5365,31 +5192,21 @@ PRODUCT_PACKAGES += \
     hal_proxy_daemon \
     hdcp1prov \
     hdcp2p2prov \
-    hostapd_cli_vendor \
     android.hardware.audio.service_64 \
     android.hardware.bluetooth@1.1-service-qti \
-    android.hardware.cas-service.example_vendor \
-    android.hardware.drm-service.clearkey_vendor \
     android.hardware.gatekeeper-service-qti \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.identity-service-qti \
     android.hardware.keymaster@4.0-service-qti \
     android.hardware.power-service \
     android.hardware.security.keymint-service-qti \
-    android.hardware.sensors-service.multihal_vendor \
-    android.hardware.thermal-service.qti_vendor \
-    android.hardware.wifi-service_vendor \
     capabilityconfigstoretest \
-    hostapd_vendor \
     pasrknob \
     qcrilNrd \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
-    vendor.qti.hardware.display.allocator-service_vendor \
     vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.display.composer-service_vendor \
-    vendor.qti.hardware.display.demura-service_vendor \
     vendor.qti.hardware.factory-service \
     vendor.qti.hardware.factory@1.0-service \
     vendor.qti.hardware.iop@2.0-service \
@@ -5404,11 +5221,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.media.c2audio@1.0-service \
     vendor.qti.memory.pasrmanager-service \
     vendor.qti.psiclient@1.0-service \
-    wpa_supplicant_vendor \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
-    ipacm_vendor \
     ipacm-diag \
     irsc_util \
     ks \
@@ -5456,7 +5271,6 @@ PRODUCT_PACKAGES += \
     rmt_storage \
     rpmbClient \
     sensors.qti \
-    sg_write_buffer_vendor \
     shsusrd \
     sigma_dut \
     slim_daemon \
@@ -5480,7 +5294,6 @@ PRODUCT_PACKAGES += \
     ubwcp_test64 \
     vendor.dpmd \
     vendor.qti.hardware.soter-provision \
-    vendor.qti.qspa-service_vendor \
     vendor.qti.qspmhal-service \
     vendor_cmd_tool \
     vmmgr \
@@ -5489,7 +5302,6 @@ PRODUCT_PACKAGES += \
     wfdvndservice \
     wifidisplayhalservice \
     wifilearner \
-    wpa_cli_vendor \
     xtra-daemon \
     xtwifi-client \
     dpmd \
