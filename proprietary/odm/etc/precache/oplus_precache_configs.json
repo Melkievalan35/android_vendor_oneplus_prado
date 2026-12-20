@@ -1,0 +1,26 @@
+{
+    "_comment": "Add for PreCache2.0",
+    "_owner": "W8030299",
+    "enable": 1,
+    "enableRE": 0,
+    "record": 0,
+    "version": 20260929,
+    "maxKeySize": 1024,
+    "maxValueSize": 4194304,
+    "maxTotalSize": 8388608,
+    "replayThreadCount": 2,
+    "name": "com.oneplus.gallery",
+    "layerInfo": {
+        "dataWritePath": "/data/user_de/0/com.oneplus.gallery/cache"
+    },
+    "WarmUp": {
+        "RT": {
+            "dataReadPath": "/odm/etc/precache/com.oneplus.gallery/rt"
+        }
+    },
+    "BringUp": {
+        "RE": {
+            "dataReadPath": "/odm/etc/precache/com.oneplus.gallery/re"
+        }
+    }
+}

@@ -1,0 +1,63 @@
+[
+  {
+        "project":"25861",
+        "name":"default",
+        "product":"CPH2805",
+        "device":"OP6505L1",
+        "model":"CPH2805",
+	"rsa_level": "R4T2",
+	"product_name":"CPH2805",
+	"market":"CPH2805",
+	"manufacturer": "OnePlus",
+	"brand": "OnePlus",
+	"first_api_level" : "36",
+	"codename":"17",
+	"version_release_or_codename":"17",
+        "release" :"17"
+  },{
+        "project":"25861",
+        "name":"in",
+        "product":"CPH2805IN",
+        "device":"OP6505L1",
+        "model":"CPH2805",
+	"rsa_level": "R4T2",
+	"product_name":"CPH2805IN",
+	"market":"CPH2805",
+	"manufacturer": "OnePlus",
+	"brand": "OnePlus",
+	"first_api_level" : "36",
+	"codename":"17",
+	"version_release_or_codename":"17",
+        "release" :"17"
+  },{
+        "project":"25861",
+        "name":"eea",
+        "product":"CPH2807EEA",
+        "device":"OP6505L1",
+        "model":"CPH2807",
+	"rsa_level": "R4T2",
+	"product_name":"CPH2807EEA",
+	"market":"CPH2807",
+	"manufacturer": "OnePlus",
+	"brand": "OnePlus",
+	"first_api_level" : "36",
+	"codename":"17",
+	"version_release_or_codename":"17",
+        "release" :"17"
+  },{
+        "project":"25861",
+        "name":"row",
+        "product":"CPH2807",
+        "device":"OP6505L1",
+        "model":"CPH2807",
+	"rsa_level": "R4T2",
+	"product_name":"CPH2807",
+	"market":"CPH2807",
+	"manufacturer": "OnePlus",
+	"brand": "OnePlus",
+	"first_api_level" : "36",
+	"codename":"17",
+	"version_release_or_codename":"17",
+        "release" :"17"
+  }
+]

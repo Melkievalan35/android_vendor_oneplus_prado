@@ -1,0 +1,29 @@
+{
+    "_comment": "Add for PreCache2.0",
+    "_owner": "W9024259",
+    "enable": 1,
+    "enableRE": 0,
+    "record": 0,
+    "version": 20261031,
+    "maxKeySize": 10240,
+    "maxValueSize": 20971520,
+    "maxTotalSize": 41943040,
+    "name": "com.android.systemui",
+    "replayThreadCount": 4,
+
+    "layerInfo": {
+        "dataWritePath": "/data/user_de/0/com.android.systemui/cache"
+    },
+
+    "WarmUp": {
+        "RT": {
+            "dataReadPath": "/odm/etc/precache/com.android.systemui/rt"
+        }
+    },
+
+    "BringUp": {
+        "RE": {
+            "dataReadPath": "/odm/etc/precache/com.android.systemui/re"
+        }
+    }
+}

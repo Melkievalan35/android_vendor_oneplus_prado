@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RFTOOLKIT>
+    <TestCase mode="QtTest, Expert, Factory">
+        <RAT name="WCDMA">
+            <Band number="1">
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="5, 8">
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="LTE">
+            <Band number="5, 8, 19">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Mid">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="1, 3, 40">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+            </Band>
+            <Band number="38, 41">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="42, 48">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="NR5G">
+            <Band number="5, 8">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Mid">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="1, 3, 40">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+            </Band>
+            <Band number="38,41">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="48, 77, 78">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+    </TestCase>
+    <TestCase mode="NPT">
+        <RAT name="WCDMA">
+            <Band number="1">
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="5, 8">
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="LTE">
+            <Band number="5, 8, 19">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Mid">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="1, 3, 40">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+            </Band>
+            <Band number="38, 41">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="42, 48">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="NR5G">
+            <Band number="5, 8">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Mid">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">0,1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="1, 3, 40">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6,5,4</Antenna>
+                </Channel>
+            </Band>
+            <Band number="38,41">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">7,6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="48, 77, 78">
+                <Channel type="Low">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+                <Channel type="High">
+                     <SubBand>0</SubBand>
+                     <Antenna paIndex="0">8,9,6,10</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+    </TestCase>
+</RFTOOLKIT>

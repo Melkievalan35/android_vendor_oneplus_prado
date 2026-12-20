@@ -1,0 +1,1 @@
+OPSPT_Version = OPSPT_V4.2.4_HIDL

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RFTOOLKIT>
+    <GeneralMode mode="QtTest, Expert, Factory, NPT">
+    <RAT name="LTE">
+        <Band number="28">
+            <Channel type="Low">27385</Channel>    <!-- 720.5MHz -->
+            <Channel type="Mid">27510</Channel>    <!-- 733MHz -->
+            <Channel type="High">27610</Channel>   <!-- 743MHz -->
+        </Band>
+    </RAT>
+    <RAT name="NR5G">
+        <Band number="28">
+            <Channel type="Low">144100</Channel>   <!-- 720.5MHz -->
+            <Channel type="Mid">146600</Channel>   <!-- 733MHz -->
+            <Channel type="High">148600</Channel>  <!-- 743MHz -->
+        </Band>
+    </RAT>
+    </GeneralMode>
+</RFTOOLKIT>

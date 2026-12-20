@@ -1,0 +1,29 @@
+{
+    "_comment": "Add for PreCache2.0",
+    "_owner": "W9025860",
+    "enable": 1,
+    "enableRE": 0,
+    "record": 0,
+    "version": 20261027,
+    "maxKeySize": 10240,
+    "maxValueSize": 20971520,
+    "maxTotalSize": 41943040,
+    "name": "com.oplus.wallpapers",
+    "replayThreadCount": 1,
+
+    "layerInfo": {
+        "dataWritePath": "/data/user_de/0/com.oplus.wallpapers/cache"
+    },
+
+    "WarmUp": {
+        "RT": {
+            "dataReadPath": "/odm/etc/precache/com.oplus.wallpapers/rt"
+        }
+    },
+
+    "BringUp": {
+        "RE": {
+            "dataReadPath": "/odm/etc/precache/com.oplus.wallpapers/re"
+        }
+    }
+}

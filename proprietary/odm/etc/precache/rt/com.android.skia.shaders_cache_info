@@ -1,0 +1,212 @@
+OtestMode:1
+Process:com.oneplus.gallery
+CacheDate:20260928223752
+GPU Version:2801484210
+OTA Version:CPH2805_11.R.01_1010_202609290542
+CleanedSize:0
+CacheSize:204 CacheMemory:630053
+Total Hashes:
+    [0  ] KeySize:1   KeyHash:3858283909    ValueSize:32     CodeHash:0
+    [1  ] KeySize:24  KeyHash:1739489917    ValueSize:1456   CodeHash:3147515656
+    [2  ] KeySize:36  KeyHash:2955804572    ValueSize:2388   CodeHash:127586363
+    [3  ] KeySize:36  KeyHash:3207020856    ValueSize:2616   CodeHash:500282908
+    [4  ] KeySize:40  KeyHash:3470254947    ValueSize:2424   CodeHash:4149385561
+    [5  ] KeySize:40  KeyHash:662935662     ValueSize:2536   CodeHash:1445559308
+    [6  ] KeySize:40  KeyHash:1025365056    ValueSize:2320   CodeHash:2756248551
+    [7  ] KeySize:40  KeyHash:288436384     ValueSize:2672   CodeHash:4082905315
+    [8  ] KeySize:44  KeyHash:161596698     ValueSize:2016   CodeHash:71519926
+    [9  ] KeySize:44  KeyHash:771781574     ValueSize:2044   CodeHash:3685952197
+    [10 ] KeySize:44  KeyHash:3445824490    ValueSize:2088   CodeHash:4107559397
+    [11 ] KeySize:48  KeyHash:902984173     ValueSize:2140   CodeHash:3762044449
+    [12 ] KeySize:48  KeyHash:2573066143    ValueSize:2336   CodeHash:1067831604
+    [13 ] KeySize:48  KeyHash:1543729552    ValueSize:2756   CodeHash:2039507141
+    [14 ] KeySize:48  KeyHash:2285955922    ValueSize:2356   CodeHash:175335488
+    [15 ] KeySize:52  KeyHash:353517026     ValueSize:2212   CodeHash:1309173968
+    [16 ] KeySize:52  KeyHash:4089292828    ValueSize:2236   CodeHash:2889464039
+    [17 ] KeySize:52  KeyHash:1510289249    ValueSize:2216   CodeHash:3285330866
+    [18 ] KeySize:52  KeyHash:256526653     ValueSize:2216   CodeHash:3285330866
+    [19 ] KeySize:52  KeyHash:4076707172    ValueSize:2236   CodeHash:1254769405
+    [20 ] KeySize:52  KeyHash:453599806     ValueSize:2532   CodeHash:2632893991
+    [21 ] KeySize:52  KeyHash:1292658568    ValueSize:3804   CodeHash:1246575727
+    [22 ] KeySize:52  KeyHash:2870346316    ValueSize:1448   CodeHash:44796895
+    [23 ] KeySize:52  KeyHash:1967172332    ValueSize:2012   CodeHash:2925145807
+    [24 ] KeySize:52  KeyHash:1041862175    ValueSize:2052   CodeHash:816864790
+    [25 ] KeySize:52  KeyHash:3734230700    ValueSize:2012   CodeHash:2925145807
+    [26 ] KeySize:52  KeyHash:2925242409    ValueSize:2012   CodeHash:2925145807
+    [27 ] KeySize:52  KeyHash:1231589895    ValueSize:2012   CodeHash:2925145807
+    [28 ] KeySize:52  KeyHash:1076548815    ValueSize:2044   CodeHash:766377953
+    [29 ] KeySize:52  KeyHash:164394144     ValueSize:2680   CodeHash:696608381
+    [30 ] KeySize:56  KeyHash:2318506834    ValueSize:2784   CodeHash:1924538063
+    [31 ] KeySize:56  KeyHash:3338312844    ValueSize:3952   CodeHash:629599077
+    [32 ] KeySize:56  KeyHash:2596215373    ValueSize:2096   CodeHash:475282510
+    [33 ] KeySize:56  KeyHash:3625409435    ValueSize:2580   CodeHash:1250403102
+    [34 ] KeySize:56  KeyHash:2842950885    ValueSize:2648   CodeHash:2000878171
+    [35 ] KeySize:56  KeyHash:1829024346    ValueSize:2256   CodeHash:2271184394
+    [36 ] KeySize:56  KeyHash:2501107453    ValueSize:2248   CodeHash:1454363894
+    [37 ] KeySize:56  KeyHash:511756491     ValueSize:2692   CodeHash:277999938
+    [38 ] KeySize:56  KeyHash:1020405706    ValueSize:2808   CodeHash:1478043656
+    [39 ] KeySize:56  KeyHash:1332016056    ValueSize:2360   CodeHash:796467872
+    [40 ] KeySize:56  KeyHash:1828676879    ValueSize:2780   CodeHash:2077574176
+    [41 ] KeySize:56  KeyHash:2996969019    ValueSize:2228   CodeHash:591806185
+    [42 ] KeySize:56  KeyHash:3222144356    ValueSize:2696   CodeHash:2949445170
+    [43 ] KeySize:64  KeyHash:3750081150    ValueSize:2676   CodeHash:397100081
+    [44 ] KeySize:64  KeyHash:2170037492    ValueSize:2676   CodeHash:2268119762
+    [45 ] KeySize:64  KeyHash:2039970074    ValueSize:2680   CodeHash:2306348763
+    [46 ] KeySize:64  KeyHash:512829999     ValueSize:4428   CodeHash:3036400085
+    [47 ] KeySize:64  KeyHash:1927323140    ValueSize:2560   CodeHash:1228869825
+    [48 ] KeySize:64  KeyHash:1063014568    ValueSize:1908   CodeHash:2498412221
+    [49 ] KeySize:64  KeyHash:2942104337    ValueSize:2536   CodeHash:1522395302
+    [50 ] KeySize:64  KeyHash:1634082215    ValueSize:2536   CodeHash:1522395302
+    [51 ] KeySize:68  KeyHash:3399897445    ValueSize:2620   CodeHash:3835367505
+    [52 ] KeySize:68  KeyHash:1954401108    ValueSize:2608   CodeHash:709002238
+    [53 ] KeySize:68  KeyHash:1971432660    ValueSize:3184   CodeHash:2980806238
+    [54 ] KeySize:68  KeyHash:1451229989    ValueSize:2228   CodeHash:2539112640
+    [55 ] KeySize:68  KeyHash:725360753     ValueSize:2704   CodeHash:2608088960
+    [56 ] KeySize:68  KeyHash:2324840067    ValueSize:3216   CodeHash:1180559320
+    [57 ] KeySize:68  KeyHash:1446805527    ValueSize:2824   CodeHash:845064767
+    [58 ] KeySize:72  KeyHash:60679753      ValueSize:2916   CodeHash:907020729
+    [59 ] KeySize:72  KeyHash:203183798     ValueSize:2164   CodeHash:3140292280
+    [60 ] KeySize:72  KeyHash:1860951166    ValueSize:2252   CodeHash:1172377844
+    [61 ] KeySize:72  KeyHash:2745271916    ValueSize:2336   CodeHash:3770132987
+    [62 ] KeySize:72  KeyHash:1211725554    ValueSize:2200   CodeHash:2107736807
+    [63 ] KeySize:72  KeyHash:3893328208    ValueSize:2240   CodeHash:3299291792
+    [64 ] KeySize:72  KeyHash:406028165     ValueSize:2264   CodeHash:2980057073
+    [65 ] KeySize:76  KeyHash:2944047225    ValueSize:2804   CodeHash:321373589
+    [66 ] KeySize:76  KeyHash:4288012574    ValueSize:2644   CodeHash:2771341814
+    [67 ] KeySize:76  KeyHash:2495006639    ValueSize:2124   CodeHash:85047876
+    [68 ] KeySize:80  KeyHash:2407535182    ValueSize:2288   CodeHash:1640560867
+    [69 ] KeySize:80  KeyHash:2267846407    ValueSize:2764   CodeHash:3830082970
+    [70 ] KeySize:80  KeyHash:978445503     ValueSize:2724   CodeHash:2063262896
+    [71 ] KeySize:80  KeyHash:2014061380    ValueSize:2708   CodeHash:822932257
+    [72 ] KeySize:80  KeyHash:1393786864    ValueSize:2720   CodeHash:3317475960
+    [73 ] KeySize:80  KeyHash:1658279875    ValueSize:2792   CodeHash:871659444
+    [74 ] KeySize:80  KeyHash:3943344637    ValueSize:2788   CodeHash:413630765
+    [75 ] KeySize:84  KeyHash:3631752671    ValueSize:2204   CodeHash:514748690
+    [76 ] KeySize:84  KeyHash:2423128121    ValueSize:2584   CodeHash:1567027098
+    [77 ] KeySize:84  KeyHash:2230091931    ValueSize:2584   CodeHash:1567027098
+    [78 ] KeySize:88  KeyHash:924498657     ValueSize:2432   CodeHash:1196544388
+    [79 ] KeySize:88  KeyHash:3924114018    ValueSize:2532   CodeHash:3460294841
+    [80 ] KeySize:88  KeyHash:191961123     ValueSize:2756   CodeHash:3850573972
+    [81 ] KeySize:88  KeyHash:3631085245    ValueSize:2748   CodeHash:221035681
+    [82 ] KeySize:88  KeyHash:2054919446    ValueSize:2192   CodeHash:1526342237
+    [83 ] KeySize:88  KeyHash:1803093152    ValueSize:2240   CodeHash:171403595
+    [84 ] KeySize:88  KeyHash:3386303137    ValueSize:2348   CodeHash:762654086
+    [85 ] KeySize:88  KeyHash:2454196070    ValueSize:2736   CodeHash:1859620599
+    [86 ] KeySize:92  KeyHash:1176235211    ValueSize:2620   CodeHash:1256619798
+    [87 ] KeySize:92  KeyHash:624725088     ValueSize:2448   CodeHash:417768824
+    [88 ] KeySize:92  KeyHash:3377497757    ValueSize:2644   CodeHash:3341688414
+    [89 ] KeySize:92  KeyHash:1650761501    ValueSize:2292   CodeHash:4188043234
+    [90 ] KeySize:92  KeyHash:480287123     ValueSize:2484   CodeHash:2290826448
+    [91 ] KeySize:92  KeyHash:1279779970    ValueSize:2292   CodeHash:4188043234
+    [92 ] KeySize:92  KeyHash:843870665     ValueSize:2484   CodeHash:2290826448
+    [93 ] KeySize:92  KeyHash:1205555652    ValueSize:2492   CodeHash:231596095
+    [94 ] KeySize:96  KeyHash:2566342204    ValueSize:2888   CodeHash:257106403
+    [95 ] KeySize:96  KeyHash:4120000030    ValueSize:4396   CodeHash:204161031
+    [96 ] KeySize:96  KeyHash:2392017527    ValueSize:2292   CodeHash:3823086159
+    [97 ] KeySize:96  KeyHash:2833530085    ValueSize:2580   CodeHash:986725125
+    [98 ] KeySize:96  KeyHash:1497839338    ValueSize:2436   CodeHash:997118788
+    [99 ] KeySize:96  KeyHash:549167658     ValueSize:2660   CodeHash:168454182
+    [100] KeySize:96  KeyHash:585143128     ValueSize:3148   CodeHash:3671379150
+    [101] KeySize:96  KeyHash:391249380     ValueSize:2728   CodeHash:3735424435
+    [102] KeySize:96  KeyHash:30046170      ValueSize:2744   CodeHash:1889159623
+    [103] KeySize:96  KeyHash:3086346257    ValueSize:3236   CodeHash:2524747177
+    [104] KeySize:96  KeyHash:564313900     ValueSize:2464   CodeHash:1708273461
+    [105] KeySize:96  KeyHash:661729934     ValueSize:2192   CodeHash:243372373
+    [106] KeySize:100 KeyHash:1305673606    ValueSize:2692   CodeHash:2167161495
+    [107] KeySize:104 KeyHash:1101978813    ValueSize:3100   CodeHash:3241691079
+    [108] KeySize:104 KeyHash:3547643467    ValueSize:3096   CodeHash:106741486
+    [109] KeySize:104 KeyHash:4040996081    ValueSize:3732   CodeHash:1798253378
+    [110] KeySize:104 KeyHash:817632814     ValueSize:3752   CodeHash:587491035
+    [111] KeySize:104 KeyHash:3933423612    ValueSize:2792   CodeHash:3593201975
+    [112] KeySize:112 KeyHash:4180410751    ValueSize:2892   CodeHash:2736808206
+    [113] KeySize:112 KeyHash:3816085083    ValueSize:2496   CodeHash:978594089
+    [114] KeySize:116 KeyHash:1198458345    ValueSize:2852   CodeHash:2215985036
+    [115] KeySize:116 KeyHash:1569084094    ValueSize:2868   CodeHash:245495800
+    [116] KeySize:116 KeyHash:1123317932    ValueSize:2848   CodeHash:222309378
+    [117] KeySize:128 KeyHash:2229762622    ValueSize:2328   CodeHash:2684390620
+    [118] KeySize:128 KeyHash:1748604560    ValueSize:2460   CodeHash:4026581230
+    [119] KeySize:128 KeyHash:2088222275    ValueSize:2940   CodeHash:88706554
+    [120] KeySize:132 KeyHash:3310673257    ValueSize:2716   CodeHash:1437961838
+    [121] KeySize:132 KeyHash:2979952563    ValueSize:2776   CodeHash:1129219745
+    [122] KeySize:132 KeyHash:1403893763    ValueSize:2844   CodeHash:1029296070
+    [123] KeySize:132 KeyHash:2928098203    ValueSize:2896   CodeHash:4077213556
+    [124] KeySize:132 KeyHash:3209571304    ValueSize:2988   CodeHash:2230717439
+    [125] KeySize:140 KeyHash:2396374621    ValueSize:2732   CodeHash:3982478106
+    [126] KeySize:140 KeyHash:621835769     ValueSize:2828   CodeHash:3243297485
+    [127] KeySize:140 KeyHash:2541874193    ValueSize:2888   CodeHash:405508046
+    [128] KeySize:140 KeyHash:1258382346    ValueSize:2984   CodeHash:2626491235
+    [129] KeySize:140 KeyHash:2753808340    ValueSize:3020   CodeHash:1905767039
+    [130] KeySize:144 KeyHash:3959889044    ValueSize:2856   CodeHash:1369014639
+    [131] KeySize:152 KeyHash:1924385815    ValueSize:3212   CodeHash:1928726637
+    [132] KeySize:152 KeyHash:1395596405    ValueSize:3348   CodeHash:823662064
+    [133] KeySize:152 KeyHash:2111034163    ValueSize:3404   CodeHash:3129920085
+    [134] KeySize:152 KeyHash:2341051622    ValueSize:2896   CodeHash:2235677394
+    [135] KeySize:152 KeyHash:3891694010    ValueSize:3000   CodeHash:1124298794
+    [136] KeySize:152 KeyHash:2920564996    ValueSize:3320   CodeHash:1093115160
+    [137] KeySize:152 KeyHash:4190382997    ValueSize:3372   CodeHash:478975168
+    [138] KeySize:152 KeyHash:336827396     ValueSize:3500   CodeHash:909025270
+    [139] KeySize:152 KeyHash:743263035     ValueSize:3212   CodeHash:1928726637
+    [140] KeySize:152 KeyHash:2681574238    ValueSize:3348   CodeHash:823662064
+    [141] KeySize:152 KeyHash:536685298     ValueSize:3404   CodeHash:3129920085
+    [142] KeySize:152 KeyHash:740172694     ValueSize:3372   CodeHash:478975168
+    [143] KeySize:152 KeyHash:4224880082    ValueSize:3500   CodeHash:909025270
+    [144] KeySize:156 KeyHash:317022909     ValueSize:2804   CodeHash:3320402943
+    [145] KeySize:156 KeyHash:1979365584    ValueSize:3100   CodeHash:3722374373
+    [146] KeySize:156 KeyHash:3982271268    ValueSize:3228   CodeHash:3685193265
+    [147] KeySize:160 KeyHash:3884817258    ValueSize:3612   CodeHash:2538649807
+    [148] KeySize:164 KeyHash:2429069792    ValueSize:3112   CodeHash:2435118055
+    [149] KeySize:168 KeyHash:1251019439    ValueSize:2436   CodeHash:38896867
+    [150] KeySize:168 KeyHash:4037625190    ValueSize:2372   CodeHash:4045711615
+    [151] KeySize:168 KeyHash:2750306796    ValueSize:2568   CodeHash:3573685375
+    [152] KeySize:168 KeyHash:1174002751    ValueSize:2468   CodeHash:3841801739
+    [153] KeySize:168 KeyHash:91443624      ValueSize:2740   CodeHash:845545154
+    [154] KeySize:168 KeyHash:3222811419    ValueSize:2740   CodeHash:1646375926
+    [155] KeySize:168 KeyHash:3937354797    ValueSize:2892   CodeHash:3793970685
+    [156] KeySize:168 KeyHash:216025653     ValueSize:2896   CodeHash:3341327970
+    [157] KeySize:168 KeyHash:1615878325    ValueSize:2564   CodeHash:1289040147
+    [158] KeySize:168 KeyHash:685259792     ValueSize:2496   CodeHash:4191700721
+    [159] KeySize:168 KeyHash:1787289371    ValueSize:2704   CodeHash:2985516158
+    [160] KeySize:172 KeyHash:499375635     ValueSize:2848   CodeHash:2233056749
+    [161] KeySize:176 KeyHash:4224698655    ValueSize:4356   CodeHash:2682999265
+    [162] KeySize:180 KeyHash:2989193396    ValueSize:3052   CodeHash:3966141502
+    [163] KeySize:180 KeyHash:1204025476    ValueSize:3028   CodeHash:3138526414
+    [164] KeySize:180 KeyHash:2441706106    ValueSize:3028   CodeHash:3556150161
+    [165] KeySize:180 KeyHash:2260749854    ValueSize:3152   CodeHash:1845218468
+    [166] KeySize:188 KeyHash:852153005     ValueSize:4796   CodeHash:68213102
+    [167] KeySize:192 KeyHash:158145887     ValueSize:3520   CodeHash:2608920021
+    [168] KeySize:192 KeyHash:2611431898    ValueSize:3520   CodeHash:2608920021
+    [169] KeySize:196 KeyHash:2285054693    ValueSize:3236   CodeHash:1773624350
+    [170] KeySize:200 KeyHash:2835812941    ValueSize:4876   CodeHash:1271972350
+    [171] KeySize:208 KeyHash:1121756840    ValueSize:2636   CodeHash:1248901598
+    [172] KeySize:208 KeyHash:3319259345    ValueSize:4000   CodeHash:3655014690
+    [173] KeySize:208 KeyHash:1515767138    ValueSize:4020   CodeHash:3761530644
+    [174] KeySize:208 KeyHash:1358579741    ValueSize:4148   CodeHash:2723258101
+    [175] KeySize:216 KeyHash:1580154792    ValueSize:3496   CodeHash:2254168270
+    [176] KeySize:216 KeyHash:497294010     ValueSize:3656   CodeHash:4247980243
+    [177] KeySize:216 KeyHash:2916283230    ValueSize:3496   CodeHash:2254168270
+    [178] KeySize:216 KeyHash:2734050678    ValueSize:3656   CodeHash:4247980243
+    [179] KeySize:220 KeyHash:1605271310    ValueSize:4544   CodeHash:953245323
+    [180] KeySize:220 KeyHash:2048091352    ValueSize:4652   CodeHash:660142984
+    [181] KeySize:240 KeyHash:1574890706    ValueSize:2980   CodeHash:2682467552
+    [182] KeySize:240 KeyHash:1973550870    ValueSize:2992   CodeHash:4094376645
+    [183] KeySize:240 KeyHash:194011981     ValueSize:2980   CodeHash:2682467552
+    [184] KeySize:240 KeyHash:2231583350    ValueSize:2992   CodeHash:4094376645
+    [185] KeySize:276 KeyHash:1646937475    ValueSize:4592   CodeHash:3626248239
+    [186] KeySize:276 KeyHash:170566046     ValueSize:4616   CodeHash:2199869039
+    [187] KeySize:276 KeyHash:139382269     ValueSize:4712   CodeHash:1079595387
+    [188] KeySize:276 KeyHash:3691862651    ValueSize:4712   CodeHash:2409034926
+    [189] KeySize:276 KeyHash:60121989      ValueSize:4616   CodeHash:2199869039
+    [190] KeySize:276 KeyHash:2972959788    ValueSize:4712   CodeHash:1079595387
+    [191] KeySize:276 KeyHash:384828095     ValueSize:4712   CodeHash:2409034926
+    [192] KeySize:284 KeyHash:565705388     ValueSize:4020   CodeHash:437686120
+    [193] KeySize:284 KeyHash:794012566     ValueSize:4152   CodeHash:3806651778
+    [194] KeySize:284 KeyHash:4170991056    ValueSize:4020   CodeHash:437686120
+    [195] KeySize:284 KeyHash:185616013     ValueSize:4152   CodeHash:3806651778
+    [196] KeySize:292 KeyHash:25316633      ValueSize:4988   CodeHash:1823233532
+    [197] KeySize:292 KeyHash:4002659372    ValueSize:5120   CodeHash:1332111113
+    [198] KeySize:316 KeyHash:3665006374    ValueSize:5040   CodeHash:4247097314
+    [199] KeySize:316 KeyHash:2766219172    ValueSize:5144   CodeHash:257781973
+    [200] KeySize:316 KeyHash:108112993     ValueSize:5148   CodeHash:1638069673
+    [201] KeySize:316 KeyHash:1880838613    ValueSize:5040   CodeHash:4247097314
+    [202] KeySize:316 KeyHash:2330055473    ValueSize:5144   CodeHash:257781973
+    [203] KeySize:316 KeyHash:3658396532    ValueSize:5148   CodeHash:1638069673

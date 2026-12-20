@@ -1,0 +1,22 @@
+{
+    "Ver": "3.1.1.1",
+    "Pulse": {
+        "EXP_LIMIT_30FPS": 16888888,
+        "EXP_LIMIT_60FPS": 7000001,
+        "VSYNC_OFFSET_30FPS": 6,
+        "VSYNC_VTIME_30FPS": 26,
+        "VSYNC_OFFSET_60FPS": 2,
+        "VSYNC_VTIME_60FPS": 16
+    },
+    "SINGLE_FRAME": {
+        "READOUT_TIME": 29,
+        "PID_STABLE_TIME": 0,
+        "EXP_THRESHOLD": 60,
+        "SF_LOCK_TIME": 400,
+        "DELAY_TIME": 0,
+        "ADVANCE_FRAME": 2,
+        "SINGLE_LOCATION": 1,
+        "USE_DELAY_EXP_TIME": 1,
+        "USE_SOF_DELAY_TIME": 1
+    }
+}

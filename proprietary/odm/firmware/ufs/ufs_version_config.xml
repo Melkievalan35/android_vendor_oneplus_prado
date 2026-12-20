@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<FIRMWARE>
+        <File name="HN8T05DEHKX073" manufacturer="SKhynix" target_version="A003"></File>
+        <File name="HN8T15DEHKX075" manufacturer="SKhynix" target_version="A003"></File>
+        <File name="KLUDG2RHJF-B0E1" manufacturer="SAMSUNG" target_version="0300"></File>
+        <File name="KLUFG4NHJB-B0E1" manufacturer="SAMSUNG" target_version="0300"></File>
+        <File name="YMUS9B4TF2D1C1" manufacturer="YMTC" target_version="0315"></File>
+        <File name="YMUSAB4TF3D1C1" manufacturer="YMTC" target_version="0315"></File>
+	<File name="YMUS8B4TF1D1C1" manufacturer="YMTC" target_version="0315"></File>
+</FIRMWARE>
+
