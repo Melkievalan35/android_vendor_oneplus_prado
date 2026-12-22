@@ -4951,7 +4951,6 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.cryptoeng@1.0 \
     vendor.oplus.hardware.display.MixLut3D-V1-ndk_platform \
     vendor.oplus.hardware.displaypanelfeature-V1-ndk_odm \
-    vendor.oplus.hardware.engineer-V1-ndk \
     vendor.oplus.hardware.esim-V1-ndk \
     vendor.oplus.hardware.extcamera@1.0 \
     vendor.oplus.hardware.fido.fido2ca-V1-ndk \
@@ -5016,7 +5015,6 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libtfadsp_sb5_5_rx_so \
     odm_lib_rfsa_adsp_libtfadsp_sb5_5_tx_so \
     com.google.android.widevine.nonupdatable \
-    vendor.oplus.hardware.engineer.aidl \
     vendor.oplus.hardware.stability.aidl \
     CACertService \
     CneApp \
@@ -5344,8 +5342,6 @@ PRODUCT_PACKAGES += \
     wifisar
 
 PRODUCT_PACKAGES += \
-    odm_etc_vintf_network_manifest_dsds_xml \
-    odm_etc_vintf_network_manifest_ssss_xml \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so

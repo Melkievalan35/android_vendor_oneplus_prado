@@ -44092,31 +44092,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.oplus.hardware.engineer-V1-ndk",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/odm/lib64/vendor.oplus.hardware.engineer-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    device_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.oplus.hardware.esim-V1-ndk",
     owner: "oneplus",
     strip: {
@@ -45685,14 +45660,6 @@ prebuilt_apex {
     owner: "oneplus",
     src: "proprietary/vendor/apex/com.google.android.widevine.nonupdatable.apex",
     filename: "com.google.android.widevine.nonupdatable.apex",
-    soc_specific: true,
-}
-
-prebuilt_apex {
-    name: "vendor.oplus.hardware.engineer.aidl",
-    owner: "oneplus",
-    src: "proprietary/vendor/apex/vendor.oplus.hardware.engineer.aidl.apex",
-    filename: "vendor.oplus.hardware.engineer.aidl.apex",
     soc_specific: true,
 }
 
@@ -53646,20 +53613,6 @@ sh_binary {
     src: "proprietary/odm/bin/wifisar",
     filename: "wifisar",
     device_specific: true,
-}
-
-install_symlink {
-    name: "odm_etc_vintf_network_manifest_dsds_xml",
-    device_specific: true,
-    installed_location: "etc/vintf/network_manifest_dsds.xml",
-    symlink_target: "/odm/etc/vintf/telephony_manifest_dsds.xml",
-}
-
-install_symlink {
-    name: "odm_etc_vintf_network_manifest_ssss_xml",
-    device_specific: true,
-    installed_location: "etc/vintf/network_manifest_ssss.xml",
-    symlink_target: "/odm/etc/vintf/telephony_manifest_ssss.xml",
 }
 
 install_symlink {
