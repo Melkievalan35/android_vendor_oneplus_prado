@@ -831,7 +831,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.oplus.bt.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oplus.bt.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.oplus.mm.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oplus.mm.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.oplus.sensor.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oplus.sensor.rc \
-    vendor/oneplus/prado/proprietary/odm/etc/init/init.oplus.storage.io_metrics.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oplus.storage.io_metrics.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.oppo.reserve.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.oppo.reserve.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.touchDaemon.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.touchDaemon.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.vendor.oplus.connectivity.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.vendor.oplus.connectivity.rc \
@@ -2962,9 +2961,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/odm/vendor/firmware/uff_spi.mdt:$(TARGET_COPY_OUT_ODM)/vendor/firmware/uff_spi.mdt \
     vendor/oneplus/prado/proprietary/system/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_SYSTEM)/etc/dolby_vision.cfg \
     vendor/oneplus/prado/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
-    vendor/oneplus/prado/proprietary/system_ext/etc/init/datafree.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/datafree.rc \
     vendor/oneplus/prado/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
-    vendor/oneplus/prado/proprietary/system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc \
     vendor/oneplus/prado/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/scaler_params.pb:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/scaler_params.pb \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/wlc_model.tflite:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/wlc_model.tflite \
@@ -3156,7 +3153,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
     vendor/oneplus/prado/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
     vendor/oneplus/prado/proprietary/vendor/etc/hal_uuid_map_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hal_uuid_map_config.xml \
-    vendor/oneplus/prado/proprietary/vendor/etc/init.qti.fm.sh:$(TARGET_COPY_OUT_VENDOR)/etc/init.qti.fm.sh \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.audio.service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service_64.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-qti.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
@@ -3169,7 +3165,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/dcfd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dcfd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/diagcommd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/diagcommd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dlsc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dlsc.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/dpmQmiMgr.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dpmQmiMgr.rc \
@@ -3180,7 +3175,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.embmssl_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.embmssl_server.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qccvendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qccvendor.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qlm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qlm-service.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.fm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.fm.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.media.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
@@ -3205,7 +3199,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/etc/init/ssgtzd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ssgtzd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/tlpd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tlpd.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.dpmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dpmd.rc \
-    vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qsap.location.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.location.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qsap.qapeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.qapeservice.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qsap.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.sensors.rc \
     vendor/oneplus/prado/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
@@ -4531,14 +4524,17 @@ PRODUCT_PACKAGES += \
     libmmrtpdecoder \
     libmmrtpencoder \
     libqcc_file_agent_sys \
+    libwfdavenhancements \
     libwfdclient \
     libwfdcommonutils \
     libwfdconfigutils \
     libwfddisplayconfig \
     libwfdmminterface \
     libwfdmmsink \
+    libwfdmmsrc_system \
     libwfdparserlite \
     libwfdrtsp \
+    libwfdservice \
     libwfdsinksm \
     libwfduibcinterface \
     libwfduibcsink \
@@ -4608,10 +4604,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.limits@1.0_system_ext \
     vendor.qti.hardware.limits@1.1_system_ext \
     vendor.qti.hardware.mwqemadapter@1.0_system_ext \
-    vendor.qti.hardware.qccsyshal@1.0_system_ext \
-    vendor.qti.hardware.qccsyshal@1.1_system_ext \
-    vendor.qti.hardware.qccsyshal@1.2-halimpl \
-    vendor.qti.hardware.qccsyshal@1.2_system_ext \
     vendor.qti.hardware.qccvndhal@1.0 \
     vendor.qti.hardware.qdutils_disp@1.0_system_ext \
     vendor.qti.hardware.qseecom-V1-ndk_system_ext \
@@ -4645,6 +4637,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp@1.1_system_ext \
     vendor.qti.hardware.wifi.keystore@1.0 \
     vendor.qti.hardware.wifidisplaysession@1.0_system_ext \
+    vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk \
     vendor.qti.hardware.wigig.netperftuner@1.0_system_ext \
     vendor.qti.hardware.wigig.supptunnel@1.0 \
     vendor.qti.ims.callcapability@1.0_system_ext \
@@ -5282,6 +5275,7 @@ PRODUCT_PACKAGES += \
     xtra-daemon \
     xtwifi-client \
     dpmd \
+    wfdservice64 \
     MixLut3DTest \
     adsp_ssr_test \
     climax \
@@ -5326,11 +5320,13 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.wifi-aidl-service \
     virtualcameraprovider \
     wlschgd \
+    init.oplus.mm-vnd \
     iw_odm \
     iwpriv \
     occe_create \
     oldc_vnd \
     oplus_kohashprocess_vendor \
+    oplus_performance \
     oplus_sensor_fb \
     oplus_sensor_ssr \
     oplus_sensor_test \

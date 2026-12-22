@@ -1,6 +1,5 @@
 
 on post-fs-data
-    exec u:r:engineer_vendor_daemon:s0 radio system -- /odm/bin/engineer_vendor_shell.sh addRadioFile
 
     mkdir /mnt/vendor/persist/engineermode
     chown system system /mnt/vendor/persist/engineermode
@@ -61,19 +60,7 @@ on post-fs-data
     chown system system /mnt/vendor/oplusreserve/factory
     chmod 0775 /mnt/vendor/oplusreserve/factory
 
-service startDiagSocket /vendor/bin/sh /odm/bin/engineer_vendor_shell.sh startDiagSocketLog
-    user root
-    group root vendor_qti_diag wakelock
-    disabled
-    oneshot
-    seclabel u:r:engineer_vendor_daemon:s0
 
-service stopDiagSocket /vendor/bin/sh /odm/bin/engineer_vendor_shell.sh stopDiagSocketLog
-    user root
-    group root vendor_qti_diag wakelock
-    disabled
-    oneshot
-    seclabel u:r:engineer_vendor_daemon:s0
 
 service OplusSysDaemon /odm/bin/oplus_sys_daemon
     user root

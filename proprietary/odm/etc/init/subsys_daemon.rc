@@ -40,21 +40,9 @@ on property:ro.soc.manufacturer=Spreadtrum
     start sprd-modem-daemon-0
 
 on property:vendor.copy_dcs_olog=1
-    start copyDcsOlog
     setprop vendor.copy_dcs_olog 0
 
-service copyDcsOlog /system/bin/sh /system/system_ext/bin/cmd.subsys.sh "copyDcsOlog"
-    class core
-    user root
-    group root system everybody sdcard_rw media_rw
-    oneshot
-    disabled
 
-service subsys-sh /vendor/bin/sh /odm/bin/init.subsys.sh
-    class main
-    user root
-    group root system radio
-    oneshot
 
 service qti-modem-daemon-0 /odm/bin/hw/subsys_daemon -l /odm/lib64/libqti-radio-service.so -i 0
     class hal
