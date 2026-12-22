@@ -806,7 +806,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/odm/etc/devices_config/devices_config.json:$(TARGET_COPY_OUT_ODM)/etc/devices_config/devices_config.json \
     vendor/oneplus/prado/proprietary/odm/etc/devices_config/sidekey_config.xml:$(TARGET_COPY_OUT_ODM)/etc/devices_config/sidekey_config.xml \
     vendor/oneplus/prado/proprietary/odm/etc/display/qdcm_calib_data_AA613_P_7_A0034_dsc_video_mode_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_AA613_P_7_A0034_dsc_video_mode_panel.json \
-    vendor/oneplus/prado/proprietary/odm/etc/feature_empty.xml:$(TARGET_COPY_OUT_ODM)/etc/feature_empty.xml \
     vendor/oneplus/prado/proprietary/odm/etc/fingerprint.json:$(TARGET_COPY_OUT_ODM)/etc/fingerprint.json \
     vendor/oneplus/prado/proprietary/odm/etc/flags.prop:$(TARGET_COPY_OUT_ODM)/etc/flags.prop \
     vendor/oneplus/prado/proprietary/odm/etc/ftm_mixer_paths.xml:$(TARGET_COPY_OUT_ODM)/etc/ftm_mixer_paths.xml \
@@ -4209,6 +4208,7 @@ PRODUCT_PACKAGES += \
     libsysmon_cdsp_skel \
     libsystem_health_mon \
     libtaautoload \
+    libtensorflowlite_c_stock \
     libtestutils \
     libtfestriping \
     libthermalclient \
@@ -5175,7 +5175,6 @@ PRODUCT_PACKAGES += \
     ftmdaemon \
     get_sleep_info \
     gpu_counter_producer_vendor \
-    hal_proxy_daemon \
     hdcp1prov \
     hdcp2p2prov \
     android.hardware.audio.service_64 \
@@ -5258,7 +5257,6 @@ PRODUCT_PACKAGES += \
     rpmbClient \
     sensors.qti \
     shsusrd \
-    sigma_dut \
     slim_daemon \
     smcinvoke_example \
     smcinvoke_skeleton \

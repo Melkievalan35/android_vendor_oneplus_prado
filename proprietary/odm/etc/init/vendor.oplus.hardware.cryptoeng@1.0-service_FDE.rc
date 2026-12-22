@@ -24,11 +24,6 @@ on property:sys.boot_completed=1 && property:persist.vendor.oplus.widevine.licen
     copy /vendor/etc/oplus_Widevine_licenses.pfm /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
     chmod 0600 /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
     chown system system /mnt/vendor/persist/data/pfm/licenses/oplus_Widevine_licenses.pfm
-    if [ "$(getprop ro.soc.model)" = "SM6450" ]; then
-        copy /vendor/etc/oplus_PPID_licenses.pfm /mnt/vendor/persist/data/pfm/licenses/oplus_PPID_licenses.pfm
-        chmod 0600 /mnt/vendor/persist/data/pfm/licenses/oplus_PPID_licenses.pfm
-        chown system system /mnt/vendor/persist/data/pfm/licenses/oplus_PPID_licenses.pfm
-    fi
 
 service hal_cryptoeng_oplus /odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
     class hal
