@@ -4519,7 +4519,6 @@ PRODUCT_PACKAGES += \
     com.quicinc.cne.server@2.0 \
     com.quicinc.cne.server@2.1 \
     com.quicinc.cne.server@2.2 \
-    vendor.qti.hardware.sigma_miracast@1.0-impl \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
@@ -4528,12 +4527,10 @@ PRODUCT_PACKAGES += \
     libdolbyproxyandroid \
     libdolbyui \
     libdpmframework \
-    libmiracastsystem \
     libmmosal \
     libmmrtpdecoder \
     libmmrtpencoder \
     libqcc_file_agent_sys \
-    libsigmautils \
     libwfdclient \
     libwfdcommonutils \
     libwfdconfigutils \
@@ -4643,8 +4640,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.qtiradio@2.6_system_ext \
     vendor.qti.hardware.radio.qtiradio@2.7 \
     vendor.qti.hardware.seccam@1.0 \
-    vendor.qti.hardware.sigma_miracast@1.0-halimpl \
-    vendor.qti.hardware.sigma_miracast@1.0_system_ext \
     vendor.qti.hardware.slmadapter@1.0_system_ext \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.vpp@1.1_system_ext \
@@ -5081,8 +5076,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.memory.pasrmanager-service.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
     vendor.qti.qspmhal-service.xml \
-    vendor.qti.hardware.sigma_miracast.xml \
-    vendor.qti.hardware.sigma_miracast_aidl.xml \
     vendor.qti.qesdsys.service.xml \
     android.hardware.ir-service.xml \
     android.hardware.power.stats-service.oplus.xml \
