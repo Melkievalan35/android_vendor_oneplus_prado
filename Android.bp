@@ -14,32 +14,6 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
-    name: "graphicbuffersource-aidl-ndk",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system/lib64/graphicbuffersource-aidl-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libnativewindow",
-                "android.hardware.graphics.common-V7-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.oplus.hardware.binaural_record-V1-ndk",
     owner: "oneplus",
     strip: {
@@ -46290,15 +46264,6 @@ prebuilt_etc_xml {
     src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_volcano.xml",
-    owner: "oneplus",
-    src: "proprietary/vendor/etc/vintf/manifest_volcano.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
     soc_specific: true,
 }
 

@@ -3555,7 +3555,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/vendor/persist/display/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/persist/display/dolby_vision.cfg
 
 PRODUCT_PACKAGES += \
-    graphicbuffersource-aidl-ndk \
     vendor.oplus.hardware.binaural_record-V1-ndk \
     vendor.oplus.hardware.cammidasservice-V1-ndk_system \
     vendor.oplus.hardware.cammidasservice@1.0_system \
@@ -5082,7 +5081,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.memory.pasrmanager-service.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
     vendor.qti.qspmhal-service.xml \
-    manifest_volcano.xml \
     vendor.qti.hardware.sigma_miracast.xml \
     vendor.qti.hardware.sigma_miracast_aidl.xml \
     vendor.qti.qesdsys.service.xml \
