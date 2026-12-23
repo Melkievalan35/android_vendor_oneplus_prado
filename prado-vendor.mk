@@ -5076,6 +5076,7 @@ PRODUCT_PACKAGES += \
     device_manifest_communication_center_aidl.xml \
     device_manifest_subsys.xml \
     manifest_misc_aidl.xml \
+    manifest_nfc.xml \
     manifest_oplusSensor_aidl.xml \
     manifest_oplus_camera_rfi.xml \
     manifest_oplus_cammidasservice_aidl.xml \
@@ -5108,7 +5109,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qegahal-service.xml \
     vibrator-default.xml \
     vintf_manifext_aidl_panelchaplin.xml \
-    manifest_dsnfc_pn560.xml \
     manifest_empty.xml \
     telephony_manifest_dsds.xml \
     telephony_manifest_ssss.xml \

@@ -46217,6 +46217,15 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
+    name: "manifest_nfc.xml",
+    owner: "oneplus",
+    src: "proprietary/odm/etc/vintf/manifest/manifest_nfc.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    device_specific: true,
+}
+
+prebuilt_etc_xml {
     name: "manifest_oplusSensor_aidl.xml",
     owner: "oneplus",
     src: "proprietary/odm/etc/vintf/manifest/manifest_oplusSensor_aidl.xml",
@@ -46501,15 +46510,6 @@ prebuilt_etc_xml {
     src: "proprietary/odm/etc/vintf/manifest/vintf_manifext_aidl_panelchaplin.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_dsnfc_pn560.xml",
-    owner: "oneplus",
-    src: "proprietary/odm/etc/vintf/manifest_dsnfc_pn560.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
     device_specific: true,
 }
 
