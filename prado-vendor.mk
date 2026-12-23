@@ -2967,6 +2967,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/scaler_params.pb:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/scaler_params.pb \
     vendor/oneplus/prado/proprietary/system_ext/etc/perf/wlc_model.tflite:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/perf/wlc_model.tflite \
+    vendor/oneplus/prado/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/oneplus/prado/proprietary/system_ext/etc/sensor/oplus_sys_sensor_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sensor/oplus_sys_sensor_config.xml \
     vendor/oneplus/prado/proprietary/vendor/etc/2024-08-20_platform_RSA_SM7635_license_6bba4e2e-1118-4182-a4f9-b5d14460d8f9.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/2024-08-20_platform_RSA_SM7635_license_6bba4e2e-1118-4182-a4f9-b5d14460d8f9.pfm \
     vendor/oneplus/prado/proprietary/vendor/etc/2024-11-05_platform_RSA_SM6650_license_aecd1db6-677b-4bf3-8948-7992b7cdfb3e.pfm:$(TARGET_COPY_OUT_VENDOR)/etc/2024-11-05_platform_RSA_SM6650_license_aecd1db6-677b-4bf3-8948-7992b7cdfb3e.pfm \
