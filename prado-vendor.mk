@@ -4518,10 +4518,12 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libSurfaceUtil_jni \
     libdiag_system \
     libdolbyproxyandroid \
     libdolbyui \
     libdpmframework \
+    libimsmedia_jni \
     libmmosal \
     libmmrtpdecoder \
     libmmrtpencoder \
@@ -4534,6 +4536,7 @@ PRODUCT_PACKAGES += \
     libwfdmminterface \
     libwfdmmsink \
     libwfdmmsrc_system \
+    libwfdnative \
     libwfdparserlite \
     libwfdrtsp \
     libwfdservice \
@@ -5345,6 +5348,9 @@ PRODUCT_PACKAGES += \
     wifisar
 
 PRODUCT_PACKAGES += \
+    system_ext_priv-app_ims_lib_arm64_libSurfaceUtil_jni_so \
+    system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
+    system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
     vendor_lib64_libEGL_adreno_so \
     vendor_lib64_libGLESv2_adreno_so \
     vendor_lib64_libq3dtools_adreno_so
