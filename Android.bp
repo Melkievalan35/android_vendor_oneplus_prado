@@ -53069,6 +53069,14 @@ sh_binary {
     device_specific: true,
 }
 
+sh_binary {
+    name: "init.oplus.wifi",
+    owner: "oneplus",
+    src: "proprietary/odm/bin/init.oplus.wifi.sh",
+    filename: "init.oplus.wifi.sh",
+    device_specific: true,
+}
+
 cc_prebuilt_binary {
     name: "iw_odm",
     stem: "iw",

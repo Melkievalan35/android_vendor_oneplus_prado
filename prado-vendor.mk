@@ -821,6 +821,8 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/prado/proprietary/odm/etc/init/android.hardware.power.stats-service.oplus.rc:$(TARGET_COPY_OUT_ODM)/etc/init/android.hardware.power.stats-service.oplus.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/commcenterd.rc:$(TARGET_COPY_OUT_ODM)/etc/init/commcenterd.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/esim@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/esim@1.0-service.rc \
+    vendor/oneplus/prado/proprietary/odm/etc/init/hw/init.oplus.display.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.display.rc \
+    vendor/oneplus/prado/proprietary/odm/etc/init/hw/init.oplus.wifi.rc:$(TARGET_COPY_OUT_ODM)/etc/init/hw/init.oplus.wifi.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.SN100x.nfc.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.SN100x.nfc.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.camera_debug_ui.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_debug_ui.rc \
     vendor/oneplus/prado/proprietary/odm/etc/init/init.camera_process.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_process.rc \
@@ -5319,6 +5321,7 @@ PRODUCT_PACKAGES += \
     virtualcameraprovider \
     wlschgd \
     init.oplus.mm-vnd \
+    init.oplus.wifi \
     iw_odm \
     iwpriv \
     occe_create \
